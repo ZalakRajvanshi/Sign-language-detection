@@ -1,0 +1,32 @@
+# Virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Model files (download during runtime)
+*.keras
+*.h5
+*.tflite
+
+# OS trash
+.DS_Store
+Thumbs.db
+
+# Large folders
+results/
+logs/
+assets/
+datasets/
+
+# Media
+*.png
+*.jpg
+*.mp4
+*.avi
+
+# TensorFlow cache
+*.pb

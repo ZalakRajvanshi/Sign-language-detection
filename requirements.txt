@@ -1,0 +1,26 @@
+# Core dependencies for ASL Sign Language Detection System
+# Python 3.8+ required
+
+# Computer Vision
+opencv-python==4.8.1.78
+mediapipe==0.10.9
+
+# Deep Learning
+tensorflow==2.15.0
+# For Apple Silicon Mac, use: tensorflow-macos==2.15.0
+
+# Data Processing
+numpy==1.24.3
+
+# Natural Language Processing
+textblob==0.17.1
+
+# Text-to-Speech
+pyttsx3==2.90
+
+protobuf==3.20.*
+
+
+
+# Optional: For better performance
+# opencv-contrib-python==4.8.1.78  # Additional OpenCV modules
